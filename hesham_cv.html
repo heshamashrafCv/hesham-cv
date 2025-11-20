@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="السيرة الذاتية الاحترافية لهشام أشرف عبدالعزيز - محاسب ومسؤول تشغيل">
+    <title>السيرة الذاتية - هشام أشرف</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --accent-color: #f59e0b;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --border-color: #e5e7eb;
+            --success-color: #10b981;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #ffffff;
+        }
+
+        body[dir="ltr"] {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body[dir="rtl"] {
+            font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .lang-toggle {
+            background: rgba(255,255,255,0.2);
+            border: 2px solid white;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .lang-toggle:hover {
+            background: rgba(255,255,255,0.3);
+            transform: scale(1.05);
+        }
+
+        .print-btn {
+            background: var(--accent-color);
+            border: none;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .print-btn:hover {
+            background: #d97706;
+            transform: scale(1.05);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--bg-light) 0%, white 100%);
+            padding: 3rem 0;
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .hero-text .title {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .hero-text .subtitle {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .hero-image {
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 4rem;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+            .hero-image {
+                width: 150px;
+                height: 150px;
+                font-size: 3rem;
+            }
+        }
+
+        /* Contact Info */
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: var(--bg-light);
+            border-radius: 10px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .contact-item a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-item a:hover {
+            color: var(--secondary-color);
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        section {
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+        }
+
+        /* Experience & Education */
+        .item {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--bg-light);
+            border-left: 4px solid var(--primary-color);
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .item:hover {
+            box-shadow: 0 5px 15px rgba(37, 99, 235, 0.1);
+            transform: translateX(5px);
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+
+        .item-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .item-subtitle {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .item-date {
+            background: var(--primary-color);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .item-description {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .item-description ul {
+            list-style: none;
+            margin-top: 0.5rem;
+        }
+
+        .item-description li {
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            position: relative;
+        }
+
+        .item-description li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--success-color);
+            font-weight: bold;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-tag {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 0.8rem 1.2rem;
+            border-radius: 25px;
+            text-align: center;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+
+        .skill-tag:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+        }
+
+        /* Languages */
+        .languages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .language-item {
+            padding: 1.5rem;
+            background: var(--bg-light);
+            border-radius: 10px;
+            border-top: 3px solid var(--accent-color);
+        }
+
+        .language-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .language-level {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Print Styles */
+        @media print {
+            header {
+                position: static;
+            }
+
+            .nav-buttons,
+            section:last-child {
+                display: none;
+            }
+
+            body {
+                background: white;
+            }
+
+            .item {
+                page-break-inside: avoid;
+            }
+
+            section {
+                page-break-inside: avoid;
+            }
+
+            h2 {
+                page-break-after: avoid;
+            }
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+
+            .header-container {
+                padding: 0 1rem;
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .hero-text h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero-text .title {
+                font-size: 1.2rem;
+            }
+
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            }
+        }
+
+        /* Accessibility */
+        a:focus,
+        button:focus {
+            outline: 2px solid var(--primary-color);
+            outline-offset: 2px;
+        }
+
+        button {
+            font-size: 1rem;
+        }
+
+        /* Smooth transitions */
+        * {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body dir="rtl">
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <span>HA</span>
+                <span id="logo-text">هشام أشرف</span>
+            </div>
+            <div class="nav-buttons">
+                <button class="print-btn" onclick="window.print()" title="طباعة أو تحميل PDF">
+                    <span id="print-text">🖨️ طباعة</span>
+                </button>
+                <button class="lang-toggle" onclick="toggleLanguage()" title="تبديل اللغة">
+                    <span id="lang-btn">EN</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 id="hero-name">هشام أشرف عبدالعزيز</h1>
+                        <div class="title" id="hero-title">محاسب ومسؤول تشغيل</div>
+                        <div class="subtitle" id="hero-location">الرياض، المملكة العربية السعودية</div>
+                        <p id="hero-about">محاسب ومسؤول تشغيل أمتلك خبرة عملية في إدارة حركة الحاويات، متابعة العمليات اليومية، وتنسيق المهام بين فرق التشغيل. لدي خبرة مالية تشمل تسجيل العمليات، إعداد القوائم المالية، وتحليل البيانات التشغيلية.</p>
+                    </div>
+                    <div class="hero-image">HA</div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <div id="contact-phone-label">الهاتف</div>
+                            <a href="tel:+966534886650">+966 53 488 6650</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <div id="contact-email-label">البريد الإلكتروني</div>
+                            <a href="mailto:hesham444888@gmail.com">hesham444888@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <div id="contact-location-label">الموقع</div>
+                            <span>الرياض</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🇪🇬</span>
+                        <div>
+                            <div id="contact-nationality-label">الجنسية</div>
+                            <span id="contact-nationality">مصري</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience-section">
+            <div class="container">
+                <h2 id="exp-title">الخبرات المهنية</h2>
+                <div id="experience-list"></div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education-section">
+            <div class="container">
+                <h2 id="edu-title">التعليم</h2>
+                <div id="education-list"></div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills-section">
+            <div class="container">
+                <h2 id="skills-title">المهارات</h2>
+                <div class="skills-grid" id="skills-list"></div>
+            </div>
+        </section>
+
+        <!-- Languages Section -->
+        <section id="languages-section">
+            <div class="container">
+                <h2 id="languages-title">اللغات</h2>
+                <div class="languages-grid" id="languages-list"></div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses-section">
+            <div class="container">
+                <h2 id="courses-title">الدورات والتدريب</h2>
+                <div id="courses-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background: #1f2937; color: white; padding: 2rem 0; text-align: center; margin-top: 3rem;">
+        <div class="container">
+            <p id="footer-text">© 2024 جميع الحقوق محفوظة - هشام أشرف عبدالعزيز</p>
+        </div>
+    </footer>
+
+    <script>
+        // ============================================================
+        // 📝 محتوى السيرة الذاتية - يمكن تعديل هذا الجزء بسهولة
+        // ============================================================
+        const cvData = {
+            ar: {
+                // المعلومات الشخصية
+                name: "هشام أشرف عبدالعزيز",
+                title: "محاسب ومسؤول تشغيل",
+                location: "الرياض، المملكة العربية السعودية",
+                about: "محاسب ومسؤول تشغيل أمتلك خبرة عملية في إدارة حركة الحاويات، متابعة العمليات اليومية، وتنسيق المهام بين فرق التشغيل. لدي خبرة مالية تشمل تسجيل العمليات، إعداد القوائم المالية، وتحليل البيانات التشغيلية، مما يدعم اتخاذ القرار ويرفع جودة وكفاءة التشغيل.",
+                phone: "+966 53 488 6650",
+                email: "hesham444888@gmail.com",
+                nationality: "مصري",
+                maritalStatus: "متزوج",
+
+                // التسميات
+                labels: {
+                    experience: "الخبرات المهنية",
+                    education: "التعليم",
+                    skills: "المهارات",
+                    languages: "اللغات",
+                    courses: "الدورات والتدريب",
+                    print: "🖨️ طباعة",
+                    phone: "الهاتف",
+                    email: "البريد الإلكتروني",
+                    location: "الموقع",
+                    nationality: "الجنسية",
+                    maritalStatus: "الحالة الاجتماعية",
+                    footer: "© 2024 جميع الحقوق محفوظة - هشام أشرف عبدالعزيز"
+                },
+
+                // الخبرات المهنية
+                experience: [
+                    {
+                        company: "شركة سدير الأولى لتأجير الحاويات",
+                        position: "محاسب مالي ومساعد مدير تشغيل",
+                        duration: "2023 - الآن",
+                        description: "إدارة العمليات المالية والتشغيلية، تنسيق حركة الحاويات اليومية، متابعة الأداء وتحسين الكفاءة",
+                        tasks: [
+                            "تنسيق حركة الحاويات اليومية وتنفيذ خطة التشغيل المعتمدة",
+                            "توزيع المهام على السائقين ومتابعة سير العمل ميدانياً",
+                            "معالجة المشكلات التشغيلية وتقليل التأخير والتوقفات",
+                            "إعداد القوائم المالية الشهرية والسنوية",
+                            "تحليل البيانات وتحسين كفاءة التشغيل"
+                        ]
+                    },
+                    {
+                        company: "شركة صهيل للاستثمار والتجارة والمقاولات",
+                        position: "محاسب - قسم المشروعات",
+                        duration: "يونيو 2022 - ديسمبر 2022",
+                        description: "إدارة الحسابات المالية والمشاريع، متابعة الموردين والعملاء",
+                        tasks: [
+                            "متابعة حسابات الموردين ومقاولي الباطن والتسويات الدورية",
+                            "إعداد المستخلصات الجارية والتأمينية",
+                            "إصدار الفواتير الإلكترونية عبر منظومة الضرائب المصرية",
+                            "تحليل حسابات الموردين والعملاء والمبيعات والمشتريات"
+                        ]
+                    },
+                    {
+                        company: "مكتب محاسبة ومراجعة ONWARD",
+                        position: "محاسب",
+                        duration: "مارس 2022 - مايو 2022",
+                        description: "العمل على منظومة الضرائب والفواتير الإلكترونية",
+                        tasks: [
+                            "العمل على منظومة الضرائب المصرية والفواتير الإلكترونية",
+                            "تجهيز الإقرارات الضريبية وفق اللوائح المعتمدة",
+                            "مراجعة المستندات الضريبية والتأكد من الالتزام بالقوانين"
+                        ]
+                    }
+                ],
+
+                // التعليم
+                education: [
+                    {
+                        school: "جامعة بني سويف",
+                        degree: "بكالوريوس تجارة - شعبة محاسبة",
+                        year: "2020",
+                        description: "درجة البكالوريوس في التجارة تخصص محاسبة"
+                    }
+                ],
+
+                // المهارات
+                skills: [
+                    "تنسيق وإدارة العمليات التشغيلية",
+                    "تحليل البيانات ومؤشرات الأداء",
+                    "إعداد التقارير التشغيلية والمالية",
+                    "حل المشكلات واتخاذ القرار",
+                    "الأنظمة المحاسبية (Odoo, Vom, Smacc, Daftra, Marn, Loyverse, Rewaa)",
+                    "Excel و Power BI",
+                    "أدوات الذكاء الاصطناعي (ChatGPT, Manous AI)",
+                    "إدارة المشاريع"
+                ],
+
+                // اللغات
+                languages: [
+                    {
+                        language: "العربية",
+                        level: "لغة الأم"
+                    },
+                    {
+                        language: "الإنجليزية",
+                        level: "متوسطة"
+                    }
+                ],
+
+                // الدورات
+                courses: [
+                    {
+                        title: "دورة إدارة العمليات التشغيلية",
+                        description: "تطوير مهارات إدارة العمليات والتشغيل"
+                    },
+                    {
+                        title: "دورة اللوجستيات وإدارة النقل",
+                        description: "تدريب متخصص في إدارة اللوجستيات والنقل"
+                    },
+                    {
+                        title: "دورة المحاسبة المالية المتقدمة",
+                        description: "تطوير مهارات المحاسبة المالية المتقدمة"
+                    },
+                    {
+                        title: "دورة تحليل البيانات باستخدام Excel و Power BI",
+                        description: "تحليل البيانات والتقارير المتقدمة"
+                    },
+                    {
+                        title: "دورة استخدام أدوات الذكاء الاصطناعي",
+                        description: "تطبيق الذكاء الاصطناعي في العمل"
+                    }
+                ]
+            },
+            en: {
+                // Personal Information
+                name: "Hesham Ashraf Abdelaziz",
+                title: "Accountant & Operations Manager",
+                location: "Riyadh, Saudi Arabia",
+                about: "An Accountant and Operations Manager with practical experience in container movement management, daily operations monitoring, and coordinating tasks between operations teams. I have financial experience that includes recording transactions, preparing financial statements, and analyzing operational data, which supports decision-making and improves the quality and efficiency of operations.",
+                phone: "+966 53 488 6650",
+                email: "hesham444888@gmail.com",
+                nationality: "Egyptian",
+                maritalStatus: "Married",
+
+                // Labels
+                labels: {
+                    experience: "Professional Experience",
+                    education: "Education",
+                    skills: "Skills",
+                    languages: "Languages",
+                    courses: "Courses & Training",
+                    print: "🖨️ Print",
+                    phone: "Phone",
+                    email: "Email",
+                    location: "Location",
+                    nationality: "Nationality",
+                    maritalStatus: "Marital Status",
+                    footer: "© 2024 All rights reserved - Hesham Ashraf Abdelaziz"
+                },
+
+                // Professional Experience
+                experience: [
+                    {
+                        company: "Sadeer Al-Oula Container Leasing Company",
+                        position: "Financial Accountant & Assistant Operations Manager",
+                        duration: "2023 - Present",
+                        description: "Managing financial and operational operations, coordinating daily container movement, monitoring performance and improving efficiency",
+                        tasks: [
+                            "Coordinating daily container movement and executing the approved operational plan",
+                            "Distributing tasks to drivers and monitoring on-site workflow",
+                            "Addressing operational issues and minimizing delays and stoppages",
+                            "Preparing monthly and annual financial statements",
+                            "Analyzing data and improving operational efficiency"
+                        ]
+                    },
+                    {
+                        company: "Saheel Investment, Trading and Contracting Company",
+                        position: "Accountant - Projects Department",
+                        duration: "June 2022 - December 2022",
+                        description: "Managing financial accounts and projects, monitoring suppliers and clients",
+                        tasks: [
+                            "Monitoring supplier and subcontractor accounts and periodic adjustments",
+                            "Preparing current and insurance payment certificates",
+                            "Issuing electronic invoices through the Egyptian tax system",
+                            "Analyzing supplier, customer, sales, and purchases accounts"
+                        ]
+                    },
+                    {
+                        company: "ONWARD Accounting and Auditing Office",
+                        position: "Accountant",
+                        duration: "March 2022 - May 2022",
+                        description: "Working on tax system and electronic invoices",
+                        tasks: [
+                            "Working on the Egyptian tax system and electronic invoices",
+                            "Preparing tax declarations according to approved regulations",
+                            "Reviewing tax documents and ensuring compliance with laws"
+                        ]
+                    }
+                ],
+
+                // Education
+                education: [
+                    {
+                        school: "Beni Suef University",
+                        degree: "Bachelor of Commerce - Accounting Division",
+                        year: "2020",
+                        description: "Bachelor degree in Commerce with Accounting specialization"
+                    }
+                ],
+
+                // Skills
+                skills: [
+                    "Coordinating and managing operational processes",
+                    "Data and performance indicator analysis",
+                    "Preparing operational and financial reports",
+                    "Problem-solving and decision-making",
+                    "Accounting systems (Odoo, Vom, Smacc, Daftra, Marn, Loyverse, Rewaa)",
+                    "Excel and Power BI",
+                    "Artificial Intelligence tools (ChatGPT, Manous AI)",
+                    "Project Management"
+                ],
+
+                // Languages
+                languages: [
+                    {
+                        language: "Arabic",
+                        level: "Native"
+                    },
+                    {
+                        language: "English",
+                        level: "Intermediate"
+                    }
+                ],
+
+                // Courses
+                courses: [
+                    {
+                        title: "Operational Management Course",
+                        description: "Developing operational management and execution skills"
+                    },
+                    {
+                        title: "Logistics and Transport Management Course",
+                        description: "Specialized training in logistics and transport management"
+                    },
+                    {
+                        title: "Advanced Financial Accounting Course",
+                        description: "Developing advanced financial accounting skills"
+                    },
+                    {
+                        title: "Data Analysis Course using Excel and Power BI",
+                        description: "Advanced data analysis and reporting"
+                    },
+                    {
+                        title: "Artificial Intelligence Tools Course",
+                        description: "Applying AI in work"
+                    }
+                ]
+            }
+        };
+
+        // ============================================================
+        // 🔧 الدوال الأساسية - لا تعدل هذا الجزء إلا إذا كنت متأكداً
+        // ============================================================
+
+        let currentLanguage = 'ar';
+
+        function toggleLanguage() {
+            currentLanguage = currentLanguage === 'ar' ? 'en' : 'ar';
+            document.documentElement.lang = currentLanguage;
+            document.documentElement.dir = currentLanguage === 'ar' ? 'rtl' : 'ltr';
+            document.body.dir = currentLanguage === 'ar' ? 'rtl' : 'ltr';
+            updateContent();
+            localStorage.setItem('preferredLanguage', currentLanguage);
+        }
+
+        function updateContent() {
+            const data = cvData[currentLanguage];
+            const isArabic = currentLanguage === 'ar';
+
+            // Update header
+            document.getElementById('logo-text').textContent = isArabic ? 'هشام أشرف' : 'Hesham Ashraf';
+            document.getElementById('lang-btn').textContent = isArabic ? 'EN' : 'AR';
+            document.getElementById('print-text').textContent = data.labels.print;
+
+            // Update hero section
+            document.getElementById('hero-name').textContent = data.name;
+            document.getElementById('hero-title').textContent = data.title;
+            document.getElementById('hero-location').textContent = data.location;
+            document.getElementById('hero-about').textContent = data.about;
+
+            // Update contact info labels
+            document.getElementById('contact-phone-label').textContent = data.labels.phone;
+            document.getElementById('contact-email-label').textContent = data.labels.email;
+            document.getElementById('contact-location-label').textContent = data.labels.location;
+            document.getElementById('contact-nationality-label').textContent = data.labels.nationality;
+            document.getElementById('contact-nationality').textContent = data.nationality;
+
+            // Update section titles
+            document.getElementById('exp-title').textContent = data.labels.experience;
+            document.getElementById('edu-title').textContent = data.labels.education;
+            document.getElementById('skills-title').textContent = data.labels.skills;
+            document.getElementById('languages-title').textContent = data.labels.languages;
+            document.getElementById('courses-title').textContent = data.labels.courses;
+            document.getElementById('footer-text').textContent = data.labels.footer;
+
+            // Update experience
+            renderExperience(data.experience);
+
+            // Update education
+            renderEducation(data.education);
+
+            // Update skills
+            renderSkills(data.skills);
+
+            // Update languages
+            renderLanguages(data.languages);
+
+            // Update courses
+            renderCourses(data.courses);
+        }
+
+        function renderExperience(experiences) {
+            const list = document.getElementById('experience-list');
+            list.innerHTML = '';
+            experiences.forEach(exp => {
+                const html = `
+                    <div class="item fade-in">
+                        <div class="item-header">
+                            <div>
+                                <div class="item-title">${exp.company}</div>
+                                <div class="item-subtitle">${exp.position}</div>
+                                <div class="item-description" style="margin-top: 0.5rem;">${exp.description}</div>
+                            </div>
+                            <div class="item-date">${exp.duration}</div>
+                        </div>
+                        <div class="item-description">
+                            <ul>
+                                ${exp.tasks.map(task => `<li>${task}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `;
+                list.innerHTML += html;
+            });
+        }
+
+        function renderEducation(educations) {
+            const list = document.getElementById('education-list');
+            list.innerHTML = '';
+            educations.forEach(edu => {
+                const html = `
+                    <div class="item fade-in">
+                        <div class="item-header">
+                            <div>
+                                <div class="item-title">${edu.school}</div>
+                                <div class="item-subtitle">${edu.degree}</div>
+                                <div class="item-description" style="margin-top: 0.5rem;">${edu.description}</div>
+                            </div>
+                            <div class="item-date">${edu.year}</div>
+                        </div>
+                    </div>
+                `;
+                list.innerHTML += html;
+            });
+        }
+
+        function renderSkills(skills) {
+            const list = document.getElementById('skills-list');
+            list.innerHTML = '';
+            skills.forEach(skill => {
+                const html = `<div class="skill-tag fade-in">${skill}</div>`;
+                list.innerHTML += html;
+            });
+        }
+
+        function renderLanguages(languages) {
+            const list = document.getElementById('languages-list');
+            list.innerHTML = '';
+            languages.forEach(lang => {
+                const html = `
+                    <div class="language-item fade-in">
+                        <div class="language-name">${lang.language}</div>
+                        <div class="language-level">${lang.level}</div>
+                    </div>
+                `;
+                list.innerHTML += html;
+            });
+        }
+
+        function renderCourses(courses) {
+            const list = document.getElementById('courses-list');
+            list.innerHTML = '';
+            courses.forEach(course => {
+                const html = `
+                    <div class="item fade-in">
+                        <div class="item-title">${course.title}</div>
+                        <div class="item-description" style="margin-top: 0.5rem;">${course.description}</div>
+                    </div>
+                `;
+                list.innerHTML += html;
+            });
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedLanguage = localStorage.getItem('preferredLanguage') || 'ar';
+            currentLanguage = savedLanguage;
+            document.documentElement.lang = currentLanguage;
+            document.documentElement.dir = currentLanguage === 'ar' ? 'rtl' : 'ltr';
+            document.body.dir = currentLanguage === 'ar' ? 'rtl' : 'ltr';
+            updateContent();
+        });
+    </script>
+</body>
+</html>
